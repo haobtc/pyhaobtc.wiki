@@ -26,6 +26,9 @@ Response
 
 ```
 
+#### code will be expired after 10 minutes and only can be used once!
+
+
 ### 3. use the code to access the API
 
 ```
