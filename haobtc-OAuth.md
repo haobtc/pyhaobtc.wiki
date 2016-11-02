@@ -3,7 +3,7 @@
 ### 1. Redirect users to request [Haobtc](https://haobtc.com/) access
 
 ``` 
-get    https://haobtc.com//auth/oauth/authorize/?state=your-state&response_type=code&client_id=your-client-id
+GET https://haobtc.com//auth/oauth/authorize/?state=your-state&response_type=code&client_id=your-client-id
 ```
 
 Parameters
@@ -17,7 +17,7 @@ Parameters
 | scope           | string   | optional    | 
 
 
-### 2. [Haobtc](https://haobtc.com/)  redirects back to your site first
+### 2. [Haobtc](https://haobtc.com/)  redirects back to your site 
 
 Response 
 
@@ -67,7 +67,7 @@ if some errors happen, will be responded:
 ### 4. Use the access token to access the user's profile
 
 ```
-get   https://haobtc.com/api/v1/user/profile/access_token=your-access-token-from-step3
+GET  https://haobtc.com/api/v1/user/profile/access_token=your-access-token-from-step3
 ```
 response 
 
