@@ -19,7 +19,6 @@
 | 40013     | invalid_request_scheme 错误的请求协议|
 | 40014     | invalid_request_method 错误的请求方法|
 | 40015     | oauth application blocked oauth 被禁用|
-
 | 40100     | 验证码发送异常，请稍后再试 |
 | 40101     | 1分钟内无法再发送验证码，请稍微再试 |
 | 40102     | 1分钟内无法再发送验证码，请稍微再试 |
