@@ -76,13 +76,13 @@ response
 ```python
 {
     user_info: {
+
         provider: "haobtc",
         uuid: user-uuid",
-        raw_info: {
-            address: user-address
-        }
+        username: user-username,
+        fullname: user-fullname,
+        address: user-btc-address
     },
-    code: 0,
     ok: true
 }
 ```
