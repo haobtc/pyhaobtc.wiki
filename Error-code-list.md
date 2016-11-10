@@ -20,6 +20,7 @@
 | 40014     | invalid_request_method 错误的请求方法|
 | 40015     | oauth application blocked oauth 被禁用|
 | 40116     | invalid_params 参数不合法 |
+| 40017     | no records 未发现相关内容 |
 | 40100     | 验证码发送异常，请稍后再试 |
 | 40101     | 1分钟内无法再次发送验证码，请稍微再试 |
 
