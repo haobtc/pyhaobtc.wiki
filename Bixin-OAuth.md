@@ -1,9 +1,9 @@
 # Welcome to the pyhaobtc wiki!
 
-### 1. Redirect users to request [HaoBTC](https://haobtc.com/) access
+### 1. Redirect users to request [Bixin](https://bixin.im/) access
 
 ``` 
-GET https://haobtc.com/auth/oauth/authorize/?state=your-state&response_type=code&client_id=your-client-id
+GET https://bixin.im/auth/oauth/authorize/?state=your-state&response_type=code&client_id=your-client-id
 ```
 
 Parameters
@@ -17,7 +17,7 @@ Parameters
 | scope           | string   | optional    | 
 
 
-### 2. [HaoBTC](https://haobtc.com/)  redirects back to your site 
+### 2. [Bixin](https://bixin.im/)  redirects back to your site 
 
 Response 
 
@@ -32,7 +32,7 @@ Response
 ### 3. use the code to access the API
 
 ```
-POST https://haobtc.com/auth/oauth/get_token/
+POST https://bixin.im/auth/oauth/get_token/
 
 ```
 
@@ -69,7 +69,7 @@ if some errors happen, will be responded:
 ### 4. Use the access token to access the user's profile
 
 ```
-GET  https://haobtc.com/api/v1/user/profile/?access_token=your-access-token-from-step3
+GET  https://bixin.im/api/v1/user/profile/?access_token=your-access-token-from-step3
 ```
 response 
 
@@ -77,11 +77,9 @@ response
 {
     user_info: {
 
-        provider: "haobtc",
+        provider: "bixin",
         uuid: user-uuid",
-        username: user-username,
-        fullname: user-fullname,
-        address: user-btc-address
+        username: user-username
     },
     ok: true
 }
